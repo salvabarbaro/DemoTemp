@@ -1,5 +1,5 @@
 # WeightIt, klassische SE, Modell OHNE Konvergenzproblem
-mod02_wit <- multinom_weightit(
+mod02_wit <- multinom_weightit(  #####  lll###
   sundayquestion ~ smoke + alcohol + sugar,
   data = mn.df, vcov = "const"
 )
