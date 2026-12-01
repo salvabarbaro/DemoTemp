@@ -1,0 +1,389 @@
+\documentclass[allowframebreaks, envcountsect, aspectratio=169]{beamer}
+%\setbeamertemplate{navigation symbols}{\insertlogo}
+\usepackage[utf8]{inputenc}
+%\usepackage{ngerman}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{mathrsfs}
+\usepackage{graphicx}
+\usepackage[nice]{nicefrac}
+\usepackage{xfrac}
+\usepackage{natbib}
+\usepackage{subfig}
+\usepackage{wasysym}
+\usepackage{booktabs}
+\usepackage{circledsteps}
+\usepackage{xcolor}
+\usepackage[style=british]{csquotes}
+\hypersetup{colorlinks,linkcolor=,urlcolor=red,citecolor=orange}
+\usepackage{hyperref}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}{Lemma}
+\newtheorem{dfn}{Definition}
+\newtheorem{expl}{Example}
+\newenvironment{aquote}[1]
+{\savebox\mybox{#1}\begin{quote}\openautoquote\hspace*{-.7ex}}
+	{\unskip\closeautoquote\vspace*{1mm}\signed{\usebox\mybox}\end{quote}}
+\setbeamertemplate{enumerate items}[square]
+\setbeamertemplate{itemize items}{$\bigstar$}
+
+\BeforeBeginEnvironment{dfn}{%
+	\setbeamercolor{block title}{fg=white,bg=violet}
+	\setbeamercolor{block body}{fg=black, bg=violet!20}
+}
+%\AfterEndEnvironment{dfn}{
+	%	\setbeamercolor{block title}{use=structure,fg=white,bg=structure.fg!75!black}
+	%	\setbeamercolor{block body}{parent=normal text,use=block title,bg=block title.bg!10!bg}
+	%}
+\BeforeBeginEnvironment{lem}{%
+	\setbeamercolor{block title}{fg=white,bg=blue}
+	\setbeamercolor{block body}{fg=black, bg=blue!20}
+}
+
+\BeforeBeginEnvironment{thm}{%
+	\setbeamercolor{block title}{fg=white,bg=red}
+	\setbeamercolor{block body}{fg=black, bg=red!20}
+}
+
+\BeforeBeginEnvironment{expl}{%
+	\setbeamercolor{block title}{fg=white,bg=purple}
+	\setbeamercolor{block body}{fg=black, bg=purple!20}
+}
+
+
+%%%%%%%%%%%%
+\makeatletter
+\defbeamertemplate*{frametitle continuation}{only if multiple}{%
+	\ifnum \numexpr\beamer@endpageofframe+1-\beamer@startpageofframe\relax > 1
+	\textmd{(%
+		\insertcontinuationcount/%
+		\the\numexpr\beamer@endpageofframe+1-\beamer@startpageofframe%
+		)}%
+	\fi%
+}
+\makeatother
+%%%%%%%%%%%%
+
+
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{theorem}[ams style]
+\setbeamertemplate{theorems}[numbered]
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{xcolor}
+\usepackage{hyperref}
+% Syntax: \colorboxed[<color model>]{<color specification>}{<math formula>}
+
+\usetheme{Berkeley}
+\usecolortheme{beetle}
+
+\addtobeamertemplate{navigation symbols}{}{ \hspace{1em}    \usebeamerfont{footline}%
+	\insertframenumber / \inserttotalframenumber }
+
+%
+%
+\logo{\includegraphics[height=0.8cm]{jgulogo.jpg}\vspace{5pt}}
+\titlegraphic{\includegraphics[width=1cm]{jgulogo.jpg}\hspace*{0.0cm}}
+
+\AtBeginSection[]
+{
+	\begin{frame}
+		\frametitle{Table Of Contents} % change to "Inhaltsverzeichnis" in German-language presentations
+		\tableofcontents[currentsection]
+	\end{frame}
+}
+
+\setbeamertemplate{enumerate items}[square]
+\setbeamertemplate{itemize items}{$\bigstar$}
+\title[\textcolor{white}{Ein Experiment}]{Perzeption des Föderalismus - Ergebnisse eines Experiments}
+\subtitle{17. Workshop zum Jahrbuch für öffentliche Finanzen}
+\author{Salvatore Barbaro und Maike Roth}
+\date{Leipzig: 20. September 2024}
+
+
+\begin{document}
+	\begin{frame}
+		\titlepage
+	\end{frame}
+
+
+\section{Einleitung: Perzeption des Föderalismus} 
+
+\begin{frame}
+	\frametitle{Haben wir eine Staatsform, die wir eigentlich ablehnen?}  % a figure-environment is usually not required, place source information into the framesubtitlte{}
+	\framesubtitle{Geringes Ansehen von föderalistischen Strukturen}
+ \begin{itemize}
+    \item Deutschland hat mit 37\% einen der höchsten Anteile an kooperativen Regionalisten im Vergleich zu anderen Ländern \citep{Schakel2021}. %was eine starke Zusammenarbeit zwischen regionalen und nationalen Ebenen widerspiegelt
+   %regionale Unabhängigkeit gegenüber der nationalen Ebene angestrebt wird
+     \item "Die Deutschen lieben offenbar den Föderalismus – vorausgesetzt, bundesweit gilt in allen sie betreffenden Lebensbereichen exakt das Gleiche!" \citep{krings202070}
+     \item Einheitlichere Lösungen auf Bundesebene wurden gewünscht \citep[S. 22]{schulze2020veranderte}.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Vergleichbare Ansichten der Studierenden und der Gesamtbevölkerung}
+\framesubtitle{\citep{stiftung2008bertelsmann}} 
+\begin{figure}[htbp]
+\begin{minipage}{0.6\textwidth}
+\includegraphics[width=\textwidth]{Bertelsmann Grafik.png}
+\caption{Einstellung zu bundeseinheitlichen Bildungsstandards}
+\end{minipage}
+\hfill
+\begin{minipage}{0.35\textwidth}
+\begin{itemize}
+    \item 25 \% der Bürger halten die Länder für überflüssig.
+    \item Vergleichbare Standards in Bereichen von Schule, globale Fragen etc. werden gewünscht.
+    \item Der Wettbewerb zwischen den Ländern wird nicht befürwortet.
+    \item Bund und EU werden eine wichtige Rolle zugesprochen.
+\end{itemize}
+\end{minipage}
+\end{figure}
+\end{frame}
+
+%      \begin{figure}[h]
+%      \centering
+%	\includegraphics[width=0.6\linewidth]{two.png}
+	%\caption{Two factors}
+%	\label{twofactors}
+%\end{figure}
+%\item Other voting methods stronger predictive power about voter preferences
+%\item An appropriate verdict will be reached by employing voting methods that consider both supporters and opponents.
+ 
+ 
+
+
+%\section{Schäuble Hypothese}
+
+%\subsection{Theoretical Background}
+\begin{frame}{Kann eine tiefere Analyse die ablehnende Haltung ändern? }
+\framesubtitle{\citep{bullerjahn2020deutschland}} 
+\begin{figure}[htbp]
+\begin{minipage}{0.4\textwidth}
+\includegraphics[width=\textwidth]{wolfgang_schaeble.png}
+\end{minipage}
+\hfill
+\begin{minipage}{0.5\textwidth}
+\begin{itemize}
+    \item Schäuble Hypothese:
+    \item Es mangelt nicht an einer grundsätzlichen Ablehnung, sondern an der zu geringen Auseinandersetzung mit den Themen.
+\end{itemize}
+\end{minipage}
+\end{figure}
+\end{frame}
+
+
+
+%\section{Experiment Durchführung}
+\section{Vorlesung Fiskalföderalismus} 
+
+%\subsection{Vorlesungsinhalte "Fiskalföderalismus"}
+
+\begin{frame}{Theorie und Praxis: Oates' Föderalismustheorie}
+\framesubtitle{\citep{oates1972fiscal}} 
+\begin{figure}[htbp]
+\begin{minipage}{0.6\textwidth}
+\includegraphics[width=\textwidth]{Oates.png}
+\end{minipage}
+\hfill
+\begin{minipage}{0.3\textwidth}
+\begin{itemize}
+    \item Lokale Präferenzen lassen sich durch eine dezentrale Bereitstellung öffentlicher Güter besser berücksichtigen
+\end{itemize}
+\end{minipage}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Tiebout-Modell: Föderalismus und Wettbewerb}
+\framesubtitle{\citep{tiebout1956pure}}
+\begin{figure}[htbp]
+\begin{minipage}{0.6\textwidth}
+\includegraphics[width=\textwidth]{Tiebout.png}
+\end{minipage}
+\hfill
+\begin{minipage}{0.3\textwidth}
+\begin{itemize}
+    \item Mobilität und Wahlfreiheit der Bürger zwischen verschiedenen Gemeinden soll zu einer effizienten Bereitstellung öffentlicher Güter führen
+    \item Empirische Untersuchungen legen Kritik offen
+\end{itemize}
+\end{minipage}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Finanzausgleich: Verteilung von Ressourcen im Föderalismus}
+\framesubtitle{\citep{lenk2023finanzausgleich}} 
+\begin{figure}[htbp]
+\begin{minipage}{0.6\textwidth}
+\includegraphics[width=\textwidth]{Finanzausgleich.png}
+\end{minipage}
+\hfill
+\begin{minipage}{0.3\textwidth}
+\begin{itemize}
+    \item Ausgleich finanzieller Ungleichheiten zwischen den Bundesländern durch Umverteilung von Steuereinnahmen
+\end{itemize}
+\end{minipage}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Finanzausgleich}
+\framesubtitle{Kommunale Finanzen} 
+    \begin{figure}[htbp]
+\begin{minipage}{0.6\textwidth}
+\includegraphics[width=\textwidth]{F_hebesätze.png}
+\end{minipage}
+\hfill
+\begin{minipage}{0.3\textwidth}
+\begin{itemize}
+    \item Wie beeinflussen unterschiedliche Hebesätze die Finanzkraft von Gemeinden?
+    \item Steuerlast variiert stark zwischen Bundesländern und auch innerhalb einzelner Gemeinden
+\end{itemize}
+\end{minipage}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Finanzausgleich}
+\framesubtitle{Interregionaler Ressourcentransfer, Quelle: \citep{henkel2021fiscal}} 
+\begin{figure}[htbp]
+\begin{minipage}{0.5\textwidth}
+\includegraphics[width=\textwidth]{F_Wirkung.png}
+\end{minipage}
+\hfill
+\begin{minipage}{0.4\textwidth}
+\begin{itemize}
+    \item Ökonomische Wirkung der Umverteilung von finanziellen Ressourcen zwischen Regionen Deutschlands, um regionale Ungleichheiten auszugleichen
+\end{itemize}
+\end{minipage}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Impossibility of the Paretian Liberalism}
+\framesubtitle{\citep{Batra1972, Sen1970}} 
+\begin{figure}[htbp]
+\begin{minipage}{0.6\textwidth}
+\includegraphics[width=\textwidth]{IPL.png}
+\end{minipage}
+\hfill
+\begin{minipage}{0.3\textwidth}
+\begin{itemize}
+    \item In einer föderalen oder liberalen Gesellschaft wird entweder die individuelle Entscheidungsfreiheit eingeschränkt oder die Pareto-Optimalität nicht erreicht
+\end{itemize}
+\end{minipage}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Finanzhilfen}
+\framesubtitle{} 
+\begin{figure}[htbp]
+\begin{minipage}{0.6\textwidth}
+\includegraphics[width=\textwidth]{Finanzhilfen.png}
+\end{minipage}
+\hfill
+\begin{minipage}{0.3\textwidth}
+\begin{itemize}
+    \item Auswirkungen von unkonditionierten und konditionierten Finanzhilfen in der Praxis
+\end{itemize}
+\end{minipage}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Wiederwahlwahrscheinlichkeit im Yardstick-Wettbewerb}
+\framesubtitle{\citep{besley1995incumbent}} 
+\begin{figure}[htbp]
+\begin{minipage}{0.6\textwidth}
+\includegraphics[width=\textwidth]{Yardstick.png}
+\end{minipage}
+\hfill
+\begin{minipage}{0.3\textwidth}
+\begin{itemize}
+    \item Steuerpolitik optimieren, um ihre Wiederwahlchancen zu maximieren
+\end{itemize}
+\end{minipage}
+\end{figure}
+\end{frame}
+
+\begin{frame}{Vertikale Externalitäten: Auswirkungen regionaler Steuererhöhungen}
+\framesubtitle{\citep{keen2002federalism}} 
+\begin{figure}[htbp]
+\begin{minipage}{0.6\textwidth}
+\includegraphics[width=\textwidth]{Vertikale_Externalitäten.png}
+\end{minipage}
+\hfill
+\begin{minipage}{0.3\textwidth}
+\begin{itemize}
+    \item Negative Auswirkungen von einem Steuerwettbewerb auf der Einnahmenseite durch horizontale und vertikale Externalitäten
+\end{itemize}
+\end{minipage}
+\end{figure}
+\end{frame}
+
+
+\section{Empirischer Teil}
+%Empirische Analyse
+
+\begin{frame}{Datenerhebung in der Vorlesung}
+\framesubtitle{}
+\begin{itemize}
+    \item Zielgruppe: Studierende im Bachelor, die das Modul Fiskalföderalismus besuchten
+    \item Quantitative online Umfrage mit insgesamt 36 Items
+    \item Fragen der Bertelsmann Stiftung sowie eigene zur Umfrage hinzugefügt
+    \begin{itemize}
+        \item 1. Befragung in der ersten Vorlesung
+    \item 2. Befragung in der letzten Veranstaltung des Semesters
+    \end{itemize}
+    \item Robuste, statistische Ergebnisse durch die Anwendung von Bootstrapping und den Mann-Whithney U-Test
+\end{itemize}
+\end{frame}
+
+%\subsection{Hypothesen}
+%\begin{frame}{Hypothesengenerierung}
+   % \begin{enumerate}
+       % \item Die Einstellung zum Wettbewerb auf der Ausgabenseite zwischen den Ländern soll positiver ausfallen.
+      %  \item Der Wettbewerb auf der Einnahmenseite soll stärker abgelehnt werden.
+       % \item Der Finanzkraftausgleich wird weiterhin positiv bewertet.
+       % \item Die Rolle der Länder wird relebvanter bewertet.
+   % \end{enumerate}
+%\end{frame}
+
+%\section{Ergebnisse}
+
+\begin{frame}{Das dazu gewonnene Wissen verändert die Wahrnehmung}
+   \begin{figure}[htbp]
+%\begin{minipage}{0.6\textwidth}
+\includegraphics[width=\linewidth]{Bootpic.pdf}
+%\end{minipage} 
+\end{figure}
+\end{frame} 
+%Unterschiede zwischen behandelten und nicht behandelten Themen
+
+\begin{frame}{Das dazu gewonnene Wissen verändert die Wahrnehmung}
+   \begin{figure}[htbp]
+\begin{minipage}{0.75\textwidth}
+\includegraphics[width=\linewidth]{logpic.pdf}
+\caption{Laut dem Kooperationsverbot ist es dem Bund nicht erlaubt, Einfluss in der Schulpolitik der Länder auszuüben, insbesondere nicht durch die Finanzierung von Bildungsmaßnahmen. Finden Sie dieses Verbot richtig?}
+\end{minipage} 
+\end{figure}
+\end{frame} 
+
+\section{Fazit und Diskussion}
+
+\begin{frame}%[allowframebreaks]
+\frametitle{Evidenz für Schäuble These im Experiment gefunden}
+\begin{itemize}
+    \item Die Beschäftigung mit institutionellen Details in Verbindung mit der Forschung zum Föderalismus beeinflusst die Wahrnehmung.
+    \item Themen, die nicht behandelt werden (bspw. die Schuldenbremse) zeigen keine signifikanten Unterschiede zwischen den zwei Umfragewerten.
+    %\item Lehrplan anderer Universitäten?
+\end{itemize}
+    
+\end{frame}
+
+
+
+\begin{frame}[allowframebreaks]
+\frametitle{Literatur}
+\begin{scriptsize}
+\bibliographystyle{elsarticle-harv}
+\bibliography{SocialChoice,PropRep}
+\end{scriptsize}
+\end{frame} 
+ 
+
+\end{document}
